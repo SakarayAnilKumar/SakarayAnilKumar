@@ -42,8 +42,9 @@ Currently exploring:
 
 ## 📫 Connect With Me
 
-- LinkedIn: [www.linkedin.com/in/anil-kumar-sakaray-68738586]
+- LinkedIn: www.linkedin.com/in/anil-kumar-sakaray-68738586
 - GitHub: https://github.com/SakarayAnilKumar
+- Official gmail: sakarayanil@gmail.com
 
 ---
 
